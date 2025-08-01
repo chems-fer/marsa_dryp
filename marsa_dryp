@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marsa Drip</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #000;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+        .product {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px;
+        }
+        .product img {
+            width: 200px;
+            height: auto;
+        }
+        .product-info {
+            text-align: center;
+        }
+        .form-container {
+            background-color: #fff;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            background-color: #000;
+            color: #fff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        footer {
+            background-color: #000;
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Marsa Drip</h1>
+    <p>Inspiration Courir.com – Paiement en espèces / Livraison en Tunisie 🇹🇳</p>
+</header>
+
+<section class="product">
+    <div class="product-info">
+        <img src="https://via.placeholder.com/200" alt="Produit 1">
+        <h3>Produit 1</h3>
+        <p>Prix: 120 DT</p>
+    </div>
+    <div class="product-info">
+        <img src="https://via.placeholder.com/200" alt="Produit 2">
+        <h3>Produit 2</h3>
+        <p>Prix: 150 DT</p>
+    </div>
+    <div class="product-info">
+        <img src="https://via.placeholder.com/200" alt="Produit 3">
+        <h3>Produit 3</h3>
+        <p>Prix: 99 DT</p>
+    </div>
+</section>
+
+<section class="form-container">
+    <h2>Commander maintenant</h2>
+    <form action="mailto:tonemail@exemple.com" method="post" enctype="text/plain">
+        <label for="nom">Nom et prénom :</label>
+        <input type="text" id="nom" name="Nom" required>
+
+        <label for="adresse">Adresse complète :</label>
+        <textarea id="adresse" name="Adresse" rows="2" required></textarea>
+
+        <label for="tel">Numéro de téléphone (+216) :</label>
+        <input type="tel" id="tel" name="Téléphone" pattern="\\+216[0-9\\s]+" required>
+
+        <label for="produit">Produit souhaité :</label>
+        <input type="text" id="produit" name="Produit" required>
+
+        <label for="taille">Taille :</label>
+        <input type="text" id="taille" name="Taille">
+
+        <button type="submit">Envoyer la commande</button>
+    </form>
+</section>
+
+<footer>
+    &copy; 2025 Marsa Drip – Tous droits réservés
+</footer>
+
+</body>
+</html>
